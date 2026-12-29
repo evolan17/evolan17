@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="./assets/nightshift.svg" width="100%" alt="Evolan17 · AI Agents + Backend · 像素夜空下，屋顶的小猫望着一颗有光环的行星">
+  <img src="./assets/nightshift.svg" width="100%" alt="Evolan17 · Agents + LLMs + Data-Centric AI · 像素夜空下，屋顶的小猫望着一颗有光环的行星">
 </p>
 
 <p align="center">
   <strong>用建模思维认识世界</strong>
 </p>
 
-我是 **Evolan**，做智能体评测，也写 Java 后端。我关注多智能体协作、博弈论和社会推理。
+我是 **Evolan**，专注于 **Agent 研发**，主要研究方向是**大模型**和 **Data-Centric AI**。我也关注多智能体协作、博弈论和社会推理。
 
-**给智能体一组数据，它能自己选对分析方法吗？** GlycoDA-Bench 用 648 个糖组学案例，把智能体的分析结果和预先设定的真值逐一对照。
+**面对不同的数据，Agent 能选对分析方法吗？** 在 GlycoDA-Bench 中，我用 648 个糖组学合成案例，研究数据复杂度和信号强度如何影响 Agent 的选择。
 
 <p align="center">
   <a href="#精选项目">精选项目</a>　·　<a href="#ai-与数据">AI 与数据</a>　·　<a href="#后端与应用">后端与应用</a>　·　<a href="#工具与实验">工具与实验</a>　·　<a href="https://evolan17.github.io/">个人博客 ↗</a>
