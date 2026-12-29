@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="104" viewBox="0 0 388 104" role="img" aria-labelledby="title desc">
+  <title id="title">spirng-ai</title>
+  <desc id="desc">用 Spring AI 接入 DeepSeek-R1 对话模型 · Java  /  Spring AI</desc>
+  <defs>
+    <radialGradient id="light" cx="41" cy="51" r="105" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#113848"/><stop offset="1" stop-color="#11162d"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="386" height="101" rx="12" fill="url(#light)" stroke="#32395c"/>
+  <path fill="#65e8cf" opacity=".78" d="M18 20h2v2h2v2h-2v2h-2v-2h-2v-2h2zM64 74h3v3h-3zM65 30h2v2h-2zM19 78h2v2h-2z"/>
+  <g transform="translate(22 34) scale(3)" shape-rendering="crispEdges">
+    <path fill="#f3f7ff" d="M2 0h8v1h-8zM1 1h1v1h-1zM0 2h1v1h-1zM0 3h1v1h-1zM0 4h1v1h-1zM0 5h1v1h-1zM0 6h1v1h-1z"/>
+    <path fill="#a6b2e8" d="M10 0h1v1h-1zM11 1h1v1h-1zM12 2h1v1h-1z"/>
+    <path fill="#65e8cf" d="M2 1h9v1h-9zM1 2h11v1h-11zM1 3h11v1h-11zM1 4h1v1h-1zM4 4h2v1h-2zM8 4h2v1h-2zM1 5h1v1h-1zM4 5h2v1h-2zM8 5h2v1h-2zM1 6h11v1h-11zM1 7h9v1h-9zM2 8h3v1h-3zM2 9h2v1h-2zM2 10h1v1h-1z"/>
+    <path fill="#309ea4" d="M12 3h1v1h-1zM12 4h1v1h-1zM12 5h1v1h-1zM12 6h1v1h-1zM10 7h2v1h-2zM5 8h6v1h-6zM4 9h1v1h-1z"/>
+  </g>
+  <path fill="#65e8cf" d="M358 21h12v12h-2v-8h-2v2h-2v2h-2v2h-2v2h-2v-2h2v-2h2v-2h2v-2h2v-2h-8z"/>
+  <g font-family="Segoe UI,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+    <text x="81" y="32" fill="#f6f8ff" font-size="18" font-weight="700">spirng-ai</text>
+    <text x="81" y="57" fill="#d3daf2" font-size="14">用 Spring AI 接入 DeepSeek-R1 对话模型</text>
+    <path fill="#65e8cf" d="M82 76h6v6h-6z"/>
+    <text x="96" y="83" fill="#65e8cf" font-family="Consolas,Menlo,monospace" font-size="12.5">Java  /  Spring AI</text>
+  </g>
+</svg>

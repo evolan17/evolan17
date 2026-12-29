@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="104" viewBox="0 0 388 104" role="img" aria-labelledby="title desc">
+  <title id="title">sky-take-out</title>
+  <desc id="desc">苍穹外卖的餐品与订单管理服务 · Java  /  Spring Boot</desc>
+  <defs>
+    <radialGradient id="light" cx="41" cy="51" r="105" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#43283b"/><stop offset="1" stop-color="#11162d"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="386" height="101" rx="12" fill="url(#light)" stroke="#32395c"/>
+  <path fill="#ffc476" opacity=".78" d="M18 20h2v2h2v2h-2v2h-2v-2h-2v-2h2zM64 74h3v3h-3zM65 30h2v2h-2zM19 78h2v2h-2z"/>
+  <g transform="translate(22 36) scale(3)" shape-rendering="crispEdges">
+    <path fill="#ffe08a" d="M3 0h7v1h-7zM2 1h1v1h-1zM4 1h1v1h-1zM6 1h2v1h-2zM9 1h2v1h-2zM1 2h11v1h-11z"/>
+    <path fill="#f3f7ff" d="M3 1h1v1h-1zM8 1h1v1h-1z"/>
+    <path fill="#ffc476" d="M5 1h1v1h-1zM0 3h13v1h-13zM5 6h4v1h-4zM6 7h1v1h-1zM1 8h11v1h-11z"/>
+    <path fill="#5ae4b9" d="M2 4h9v1h-9zM0 5h4v1h-4zM5 5h3v1h-3zM9 5h4v1h-4z"/>
+    <path fill="#ff6b86" d="M1 6h4v1h-4zM9 6h3v1h-3z"/>
+    <path fill="#ed784d" d="M1 7h5v1h-5zM7 7h5v1h-5zM2 9h9v1h-9z"/>
+  </g>
+  <path fill="#ffc476" d="M358 21h12v12h-2v-8h-2v2h-2v2h-2v2h-2v2h-2v-2h2v-2h2v-2h2v-2h2v-2h-8z"/>
+  <g font-family="Segoe UI,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+    <text x="81" y="32" fill="#f6f8ff" font-size="18" font-weight="700">sky-take-out</text>
+    <text x="81" y="57" fill="#d3daf2" font-size="14">苍穹外卖的餐品与订单管理服务</text>
+    <path fill="#ffc476" d="M82 76h6v6h-6z"/>
+    <text x="96" y="83" fill="#ffc476" font-family="Consolas,Menlo,monospace" font-size="12.5">Java  /  Spring Boot</text>
+  </g>
+</svg>

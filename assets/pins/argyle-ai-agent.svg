@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="104" viewBox="0 0 388 104" role="img" aria-labelledby="title desc">
+  <title id="title">argyle-ai-agent</title>
+  <desc id="desc">智能体服务的基础接口和异常处理 · Java  /  Spring Boot</desc>
+  <defs>
+    <radialGradient id="light" cx="41" cy="51" r="105" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#421e43"/><stop offset="1" stop-color="#11162d"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="386" height="101" rx="12" fill="url(#light)" stroke="#32395c"/>
+  <path fill="#ff90ac" opacity=".78" d="M18 20h2v2h2v2h-2v2h-2v-2h-2v-2h2zM64 74h3v3h-3zM65 30h2v2h-2zM19 78h2v2h-2z"/>
+  <g transform="translate(22 34) scale(3)" shape-rendering="crispEdges">
+    <path fill="#f3f7ff" d="M5 0h2v1h-2zM3 1h2v1h-2zM7 1h2v1h-2zM1 2h2v1h-2zM9 2h2v1h-2zM0 3h1v1h-1zM3 3h1v1h-1zM8 3h1v1h-1zM0 4h1v1h-1zM4 4h2v1h-2zM7 4h2v1h-2zM0 5h1v1h-1zM6 5h1v1h-1zM0 6h1v1h-1zM6 6h1v1h-1zM0 7h1v1h-1zM6 7h1v1h-1zM1 8h1v1h-1zM6 8h1v1h-1zM3 9h1v1h-1zM6 9h1v1h-1zM5 10h1v1h-1z"/>
+    <path fill="#ffe08a" d="M5 1h2v1h-2zM3 2h6v1h-6zM4 3h4v1h-4zM6 4h1v1h-1z"/>
+    <path fill="#ff90ac" d="M1 3h2v1h-2zM9 3h2v1h-2zM2 4h2v1h-2zM9 4h2v1h-2zM3 5h3v1h-3zM7 5h3v1h-3zM3 6h3v1h-3zM7 6h3v1h-3zM3 7h3v1h-3zM7 7h3v1h-3zM4 8h2v1h-2zM7 8h2v1h-2zM7 9h1v1h-1z"/>
+    <path fill="#de426e" d="M11 3h1v1h-1zM11 4h1v1h-1zM10 5h2v1h-2zM10 6h2v1h-2zM10 7h2v1h-2zM9 8h2v1h-2zM8 9h1v1h-1zM6 10h1v1h-1z"/>
+    <path fill="#fa7096" d="M1 4h1v1h-1zM1 5h2v1h-2zM1 6h2v1h-2zM1 7h2v1h-2zM2 8h2v1h-2zM4 9h2v1h-2z"/>
+  </g>
+  <path fill="#ff90ac" d="M358 21h12v12h-2v-8h-2v2h-2v2h-2v2h-2v2h-2v-2h2v-2h2v-2h2v-2h2v-2h-8z"/>
+  <g font-family="Segoe UI,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+    <text x="81" y="32" fill="#f6f8ff" font-size="18" font-weight="700">argyle-ai-agent</text>
+    <text x="81" y="57" fill="#d3daf2" font-size="14">智能体服务的基础接口和异常处理</text>
+    <path fill="#ff90ac" d="M82 76h6v6h-6z"/>
+    <text x="96" y="83" fill="#ff90ac" font-family="Consolas,Menlo,monospace" font-size="12.5">Java  /  Spring Boot</text>
+  </g>
+</svg>

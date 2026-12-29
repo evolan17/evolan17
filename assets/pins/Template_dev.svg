@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="104" viewBox="0 0 388 104" role="img" aria-labelledby="title desc">
+  <title id="title">Template_dev</title>
+  <desc id="desc">前后端开发模板，含管理界面和示例页面 · TypeScript  /  React</desc>
+  <defs>
+    <radialGradient id="light" cx="41" cy="51" r="105" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1c3362"/><stop offset="1" stop-color="#11162d"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="386" height="101" rx="12" fill="url(#light)" stroke="#32395c"/>
+  <path fill="#7acaff" opacity=".78" d="M18 20h2v2h2v2h-2v2h-2v-2h-2v-2h2zM64 74h3v3h-3zM65 30h2v2h-2zM19 78h2v2h-2z"/>
+  <g transform="translate(22 34) scale(3)" shape-rendering="crispEdges">
+    <path fill="#f3f7ff" d="M1 0h11v1h-11zM0 1h1v1h-1zM0 2h1v1h-1zM0 3h1v1h-1zM0 4h1v1h-1zM0 5h1v1h-1zM0 6h1v1h-1zM0 7h1v1h-1zM0 8h1v1h-1zM0 9h1v1h-1z"/>
+    <path fill="#ff6b86" d="M1 1h1v1h-1z"/>
+    <path fill="#ffe08a" d="M2 1h1v1h-1zM6 8h4v1h-4z"/>
+    <path fill="#5ae4b9" d="M3 1h1v1h-1z"/>
+    <path fill="#7acaff" d="M4 1h8v1h-8zM2 4h1v1h-1zM3 5h1v1h-1zM4 6h1v1h-1zM3 7h1v1h-1zM2 8h1v1h-1z"/>
+    <path fill="#4d7ce2" d="M12 1h1v1h-1zM1 2h12v1h-12zM12 3h1v1h-1zM12 4h1v1h-1zM12 5h1v1h-1zM12 6h1v1h-1zM12 7h1v1h-1zM12 8h1v1h-1zM12 9h1v1h-1zM1 10h12v1h-12z"/>
+    <path fill="#a6b2e8" d="M0 10h1v1h-1z"/>
+  </g>
+  <path fill="#7acaff" d="M358 21h12v12h-2v-8h-2v2h-2v2h-2v2h-2v2h-2v-2h2v-2h2v-2h2v-2h2v-2h-8z"/>
+  <g font-family="Segoe UI,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+    <text x="81" y="32" fill="#f6f8ff" font-size="18" font-weight="700">Template_dev</text>
+    <text x="81" y="57" fill="#d3daf2" font-size="14">前后端开发模板，含管理界面和示例页面</text>
+    <path fill="#7acaff" d="M82 76h6v6h-6z"/>
+    <text x="96" y="83" fill="#7acaff" font-family="Consolas,Menlo,monospace" font-size="12.5">TypeScript  /  React</text>
+  </g>
+</svg>

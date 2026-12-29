@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="104" viewBox="0 0 388 104" role="img" aria-labelledby="title desc">
+  <title id="title">spring-cloud-demo</title>
+  <desc id="desc">实践服务发现、网关鉴权与跨服务调用 · Java  /  Eureka  /  Feign</desc>
+  <defs>
+    <radialGradient id="light" cx="41" cy="51" r="105" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1c3362"/><stop offset="1" stop-color="#11162d"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="386" height="101" rx="12" fill="url(#light)" stroke="#32395c"/>
+  <path fill="#7acaff" opacity=".78" d="M18 20h2v2h2v2h-2v2h-2v-2h-2v-2h2zM64 74h3v3h-3zM65 30h2v2h-2zM19 78h2v2h-2z"/>
+  <g transform="translate(18 34) scale(3)" shape-rendering="crispEdges">
+    <path fill="#f3f7ff" d="M5 0h4v1h-4zM4 1h2v1h-2zM3 2h2v1h-2zM2 3h2v1h-2zM1 4h2v1h-2zM0 5h2v1h-2zM7 5h1v1h-1zM0 6h1v1h-1zM6 6h3v1h-3zM0 7h1v1h-1zM5 7h5v1h-5zM7 8h1v1h-1zM7 9h1v1h-1zM7 10h1v1h-1z"/>
+    <path fill="#7acaff" d="M6 1h3v1h-3zM5 2h5v1h-5zM4 3h6v1h-6zM3 4h10v1h-10zM2 5h5v1h-5zM8 5h6v1h-6zM1 6h5v1h-5zM9 6h5v1h-5zM1 7h4v1h-4zM10 7h4v1h-4zM1 8h6v1h-6zM8 8h4v1h-4z"/>
+    <path fill="#a6b2e8" d="M9 1h1v1h-1z"/>
+    <path fill="#4d7ce2" d="M10 2h1v1h-1zM10 3h3v1h-3zM13 4h1v1h-1zM14 5h1v1h-1zM14 6h1v1h-1zM14 7h1v1h-1zM12 8h2v1h-2zM2 9h5v1h-5zM8 9h4v1h-4z"/>
+  </g>
+  <path fill="#7acaff" d="M358 21h12v12h-2v-8h-2v2h-2v2h-2v2h-2v2h-2v-2h2v-2h2v-2h2v-2h2v-2h-8z"/>
+  <g font-family="Segoe UI,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+    <text x="81" y="32" fill="#f6f8ff" font-size="18" font-weight="700">spring-cloud-demo</text>
+    <text x="81" y="57" fill="#d3daf2" font-size="14">实践服务发现、网关鉴权与跨服务调用</text>
+    <path fill="#7acaff" d="M82 76h6v6h-6z"/>
+    <text x="96" y="83" fill="#7acaff" font-family="Consolas,Menlo,monospace" font-size="12.5">Java  /  Eureka  /  Feign</text>
+  </g>
+</svg>
